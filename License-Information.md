@@ -1,1 +1,1 @@
-License Information v1
+License Information v2
